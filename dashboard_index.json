@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T03:49:14.929926",
+    "generatedAt": "2026-12-06T03:29:21.662425",
     "version": 99,
     "jobCount": 60,
     "byRegion": {
@@ -22,14 +22,14 @@
       "public_jobs.json": {
         "rawCount": 6,
         "keptCount": 6,
-        "generatedAt": "2026-12-05T03:46:53.942517",
+        "generatedAt": "2026-12-06T03:27:06.605851",
         "source": "public-region-seed-fix",
         "errors": []
       },
       "uiwang_jobs.json": {
         "rawCount": 15,
         "keptCount": 15,
-        "generatedAt": "2026-12-05T03:47:04.837200",
+        "generatedAt": "2026-12-06T03:27:18.616623",
         "source": "uiwang",
         "errors": [
           "https://www.uiwang.go.kr/UWKORINFO1002: 500 Server Error: Internal Server Error for url: https://www.uiwang.go.kr/UWKORINFO1002"
@@ -38,27 +38,27 @@
       "anyang_jobs.json": {
         "rawCount": 0,
         "keptCount": 0,
-        "generatedAt": "2026-12-05T03:48:13.607951",
+        "generatedAt": "2026-12-06T03:28:26.346683",
         "source": "anyang-living-area-v3",
         "errors": [
-          "https://www.jobkorea.co.kr/Search/?stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x7bf1c0102cf0>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=20)'))"
+          "https://www.jobkorea.co.kr/Search/?stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobkorea.co.kr', port=443) at 0x7138ad1dddf0>, 'Connection to www.jobkorea.co.kr timed out. (connect timeout=20)'))"
         ]
       },
       "clinical_jobs.json": {
         "rawCount": 36,
         "keptCount": 36,
-        "generatedAt": "2026-12-05T03:48:25.639613",
+        "generatedAt": "2026-12-06T03:28:33.107767",
         "source": "clinical",
         "errors": []
       },
       "cabin_jobs.json": {
         "rawCount": 3,
         "keptCount": 3,
-        "generatedAt": "2026-12-05T03:49:14.881244",
+        "generatedAt": "2026-12-06T03:29:21.609621",
         "source": "cabin",
         "errors": [
           "https://koreanair.recruiter.co.kr/career/jobs/99647: 404 Client Error: Not Found for url: https://koreanair.recruiter.co.kr/career/jobs/99647",
-          "https://flyasiana.recruiter.co.kr/career/jobs/88541: HTTPSConnectionPool(host='flyasiana.recruiter.co.kr', port=443): Max retries exceeded with url: /career/jobs/88541 (Caused by ConnectTimeoutError(<HTTPSConnection(host='flyasiana.recruiter.co.kr', port=443) at 0x7c23459f2780>, 'Connection to flyasiana.recruiter.co.kr timed out. (connect timeout=20)'))",
+          "https://flyasiana.recruiter.co.kr/career/jobs/88541: HTTPSConnectionPool(host='flyasiana.recruiter.co.kr', port=443): Max retries exceeded with url: /career/jobs/88541 (Caused by ConnectTimeoutError(<HTTPSConnection(host='flyasiana.recruiter.co.kr', port=443) at 0x7c7b48dee180>, 'Connection to flyasiana.recruiter.co.kr timed out. (connect timeout=20)'))",
           "https://jejuair.recruiter.co.kr/career/jobs/103719: 404 Client Error: Not Found for url: https://jejuair.recruiter.co.kr/career/jobs/103719",
           "https://twayair.recruiter.co.kr/career/jobs/82723: HTTPSConnectionPool(host='twayair.recruiter.co.kr', port=443): Max retries exceeded with url: /career/jobs/82723 (Caused by NameResolutionError(\"HTTPSConnection(host='twayair.recruiter.co.kr', port=443): Failed to resolve 'twayair.recruiter.co.kr' ([Errno -2] Name or service not known)\"))"
         ]
@@ -67,7 +67,7 @@
   },
   "jobs": [
     {
-      "id": "uiwang-5982910715574499487",
+      "id": "uiwang-5693967850719296292",
       "title": "(사)대한노인회 의왕시지회 직원 채용 공고 첨부파일",
       "organization": "의왕시청",
       "category": "public",
@@ -83,7 +83,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-7672641351772732451",
+      "id": "uiwang-7252228390900072107",
       "title": "의왕시니어클럽 직원 공개채용 공고 첨부파일",
       "organization": "의왕시청",
       "category": "public",
@@ -99,7 +99,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-94274882342602350",
+      "id": "uiwang-7958254416777924132",
       "title": "[의왕시청소년재단] 의왕시청소년재단 임원(대표이사) 공개모집 공고 첨부파일",
       "organization": "의왕시청",
       "category": "public",
@@ -115,7 +115,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-9188180339619433879",
+      "id": "uiwang-7983607121919387595",
       "title": "[의왕시청소년재단] 의왕시청소년재단 선임직 임원(이사·감사) 공개모집 공고 첨부파일",
       "organization": "의왕시청",
       "category": "public",
@@ -131,7 +131,7 @@
       "status": "unknown"
     },
     {
-      "id": "cabin-1883081846625079943",
+      "id": "cabin-2410769144161859135",
       "title": "é¦é¡µ",
       "organization": "중국동방항공",
       "category": "cabin",
@@ -147,7 +147,7 @@
       "description": "ï»¿ é¦é¡µ æèé¡¹ç® Recruitment project çè®¡åç®¡å¹ç Management trainee æ ¡å­æè Campus recruitment é£è¡å­¦çæè Pilot recruitment ä¹å¡ãå®å ¨åæè Crew recruitment ç¤¾ä¼æè Social recruit"
     },
     {
-      "id": "uiwang-5245084083696243164",
+      "id": "uiwang-8699441235534546970",
       "title": "시설공사 하자검사 현황",
       "organization": "의왕시청",
       "category": "public",
@@ -163,7 +163,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-7364765024720738722",
+      "id": "uiwang-7913562856842350206",
       "title": "지방기업 규제애로 신고센터",
       "organization": "의왕시청",
       "category": "public",
@@ -275,7 +275,7 @@
       "description": "과천도시공사 채용공고 페이지 바로가기"
     },
     {
-      "id": "uiwang-9070565151961764056",
+      "id": "uiwang-590307050426061799",
       "title": "교통정보센터",
       "organization": "의왕시청",
       "category": "public",
@@ -291,7 +291,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-4810223414035195010",
+      "id": "uiwang-3388660939894011263",
       "title": "장애인 특별공급",
       "organization": "의왕시청",
       "category": "public",
@@ -307,7 +307,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-6943598033320542934",
+      "id": "uiwang-8530506373617973219",
       "title": "통합정보센터",
       "organization": "의왕시청",
       "category": "public",
@@ -323,7 +323,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-4606122383894910424",
+      "id": "uiwang-6057544827141743524",
       "title": "오전커뮤니티센터",
       "organization": "의왕시청",
       "category": "public",
@@ -339,7 +339,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-1169373603429264628",
+      "id": "uiwang-6656462589313834527",
       "title": "포일어울림센터",
       "organization": "의왕시청",
       "category": "public",
@@ -355,7 +355,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-4780816179870765637",
+      "id": "uiwang-6216712608126404843",
       "title": "복합커뮤니티센터",
       "organization": "의왕시청",
       "category": "public",
@@ -371,7 +371,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-7961186017518501256",
+      "id": "uiwang-8136746173904777249",
       "title": "백운커뮤니티센터",
       "organization": "의왕시청",
       "category": "public",
@@ -387,7 +387,7 @@
       "status": "unknown"
     },
     {
-      "id": "clinical-4568875796569216772",
+      "id": "clinical-2932159854146755485",
       "title": "합격 시 50만원 홀터 분석 담당 임상병리사 채용(제주) 제주 제주시 외 신입·경력 초대졸↑ (주)씨어스 기업이미지 ~12.14(월)",
       "organization": "사람인",
       "category": "clinical",
@@ -403,7 +403,7 @@
       "description": "합격 시 50만원 홀터 분석 담당 임상병리사 채용(제주) 제주 제주시 외 신입·경력 초대졸↑ (주)씨어스 기업이미지 ~12.14(월) 스크랩 입사지원"
     },
     {
-      "id": "clinical-2733414930999086157",
+      "id": "clinical-4637859080379142223",
       "title": "평택 동삭동 내과에서 임상병리사님 채용합니다. 경기 평택시 경력무관 학력무관 평택베스트내과의원 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -419,7 +419,7 @@
       "description": "평택 동삭동 내과에서 임상병리사님 채용합니다. 경기 평택시 경력무관 학력무관 평택베스트내과의원 채용시 스크랩 입사지원"
     },
     {
-      "id": "cabin-5557734013928211792",
+      "id": "cabin-2936568737363311727",
       "title": "진에어 채용",
       "organization": "진에어",
       "category": "cabin",
@@ -435,7 +435,7 @@
       "description": "10개씩 보기 20개씩 보기 30개씩 보기 50개씩 보기 100개씩 보기 검색"
     },
     {
-      "id": "clinical-2488621741565337566",
+      "id": "clinical-2822105649343328289",
       "title": "진단검사실 직원 채용합니다. 경기 화성시 경력 2~10년 초대졸↑ 나이스병원 ~12.25(금)",
       "organization": "사람인",
       "category": "clinical",
@@ -451,7 +451,7 @@
       "description": "진단검사실 직원 채용합니다. 경기 화성시 경력 2~10년 초대졸↑ 나이스병원 ~12.25(금) 스크랩 입사지원"
     },
     {
-      "id": "clinical-1639274173286044195",
+      "id": "clinical-3011619178598629259",
       "title": "임상병리사 채용 경기 이천시 사택제공 금강메디컬의원 기업이미지 ~01.01(금)",
       "organization": "사람인",
       "category": "clinical",
@@ -467,8 +467,8 @@
       "description": "임상병리사 채용 경기 이천시 사택제공 금강메디컬의원 기업이미지 ~01.01(금) 스크랩 입사지원"
     },
     {
-      "id": "clinical-6617620774967479947",
-      "title": "임상병리사 정규직 1명 채용함. 전남광주 광산구 점심식사 제공 이현진신경과&김은정내과의원 ~12.13(일)",
+      "id": "clinical-915895033097278265",
+      "title": "임상병리사 정규직 1명 채용함. 전남광주 광산구 점심식사 제공 이현진신경과&김은정내과의원 D-7",
       "organization": "사람인",
       "category": "clinical",
       "track": "clinical",
@@ -480,10 +480,10 @@
       "source": "사람인 임상병리",
       "sourceType": "job-board",
       "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55567034&cn=job-industry&cns=recently-list&t_category=job_recruit&t_content=generic&referNonce=",
-      "description": "임상병리사 정규직 1명 채용함. 전남광주 광산구 점심식사 제공 이현진신경과&김은정내과의원 ~12.13(일) 스크랩 입사지원"
+      "description": "임상병리사 정규직 1명 채용함. 전남광주 광산구 점심식사 제공 이현진신경과&김은정내과의원 D-7 스크랩 입사지원"
     },
     {
-      "id": "clinical-3229854931644894251",
+      "id": "clinical-5391899483108319085",
       "title": "임상병리사 신입/경력 채용 경남 고성군 경력무관 초대졸↑ 삼성가정의학과의원 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -499,7 +499,23 @@
       "description": "임상병리사 신입/경력 채용 경남 고성군 경력무관 초대졸↑ 삼성가정의학과의원 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-2503854999083284920",
+      "id": "clinical-5569631331720833039",
+      "title": "인기있는 [인천][부평]청각사 청능사 임상병리사 신입/경력 채용 인천 부평구 경력무관 초대졸↑ 부평뱅뱅이비인후과 기업이미지 상시채용",
+      "organization": "사람인",
+      "category": "clinical",
+      "track": "clinical",
+      "region": "서울/경기",
+      "employmentType": "임상병리",
+      "postedAt": "",
+      "deadline": "",
+      "status": "unknown",
+      "source": "사람인 임상병리",
+      "sourceType": "job-board",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55233774&cn=job-industry&cns=recently-list&t_category=job_recruit&t_content=generic&referNonce=",
+      "description": "인기있는 [인천][부평]청각사 청능사 임상병리사 신입/경력 채용 인천 부평구 경력무관 초대졸↑ 부평뱅뱅이비인후과 기업이미지 상시채용 스크랩 입사지원"
+    },
+    {
+      "id": "clinical-270088712684555929",
       "title": "의료법인 신원의료재단 혈액학부 경력직 병리사 모집(주,야) 경기 광명시 점심식사 제공 의료법인 신원의료재단 신원의학연구소 기업이미지 ~12.31(목)",
       "organization": "사람인",
       "category": "clinical",
@@ -515,39 +531,7 @@
       "description": "의료법인 신원의료재단 혈액학부 경력직 병리사 모집(주,야) 경기 광명시 점심식사 제공 의료법인 신원의료재단 신원의학연구소 기업이미지 ~12.31(목) 스크랩 입사지원"
     },
     {
-      "id": "clinical-7629987576338166031",
-      "title": "의료 지원 TOP100 [녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (광주) 전남광주 북구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
-      "organization": "사람인",
-      "category": "clinical",
-      "track": "clinical",
-      "region": "서울/경기",
-      "employmentType": "임상병리",
-      "postedAt": "",
-      "deadline": "",
-      "status": "unknown",
-      "source": "사람인 임상병리",
-      "sourceType": "job-board",
-      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55755075&cn=job-industry&cns=recently-list&t_category=job_recruit&t_content=generic&referNonce=",
-      "description": "의료 지원 TOP100 [녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (광주) 전남광주 북구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
-    },
-    {
-      "id": "clinical-1195568637263519945",
-      "title": "의료 스크랩 급상승 [녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (안산) 경기 시흥시 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
-      "organization": "사람인",
-      "category": "clinical",
-      "track": "clinical",
-      "region": "경기",
-      "employmentType": "임상병리",
-      "postedAt": "",
-      "deadline": "",
-      "status": "unknown",
-      "source": "사람인 임상병리",
-      "sourceType": "job-board",
-      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55503235&cn=job-industry&cns=recently-list&t_category=job_recruit&t_content=generic&referNonce=",
-      "description": "의료 스크랩 급상승 [녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (안산) 경기 시흥시 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
-    },
-    {
-      "id": "clinical-928794714056154859",
+      "id": "clinical-3116130884500170042",
       "title": "시흥 은계지구 수면다원검사를 진행할 임상병리사분을 모십니다 경기 시흥시 경력무관 초대졸↑ (주)마이메딕스 기업이미지 ~01.11(월)",
       "organization": "사람인",
       "category": "clinical",
@@ -563,7 +547,7 @@
       "description": "시흥 은계지구 수면다원검사를 진행할 임상병리사분을 모십니다 경기 시흥시 경력무관 초대졸↑ (주)마이메딕스 기업이미지 ~01.11(월) 스크랩 입사지원"
     },
     {
-      "id": "clinical-60497775267628138",
+      "id": "clinical-1956721669256896974",
       "title": "수면다원검사 서울지역 프리랜서 임상병리사 모십니다. 인천 남동구 경력무관 초대졸↑ 빅메디칼 기업이미지 ~12.24(목)",
       "organization": "사람인",
       "category": "clinical",
@@ -579,7 +563,7 @@
       "description": "수면다원검사 서울지역 프리랜서 임상병리사 모십니다. 인천 남동구 경력무관 초대졸↑ 빅메디칼 기업이미지 ~12.24(목) 스크랩 입사지원"
     },
     {
-      "id": "clinical-7696189035256588688",
+      "id": "clinical-5453921006946058424",
       "title": "수면다원검사 군포 프리랜서 임상병리사 모십니다. 인천 남동구 경력무관 초대졸↑ 빅메디칼 기업이미지 ~12.24(목)",
       "organization": "사람인",
       "category": "clinical",
@@ -595,7 +579,7 @@
       "description": "수면다원검사 군포 프리랜서 임상병리사 모십니다. 인천 남동구 경력무관 초대졸↑ 빅메디칼 기업이미지 ~12.24(목) 스크랩 입사지원"
     },
     {
-      "id": "clinical-2310120859537593458",
+      "id": "clinical-32466587789208457",
       "title": "수면기사/임상병리사 경력무관 채용 - 정규직 서울스페셜수면의원 서울 강남구 경력무관 ~12.20(일)",
       "organization": "사람인",
       "category": "clinical",
@@ -607,11 +591,11 @@
       "status": "unknown",
       "source": "사람인 임상병리",
       "sourceType": "job-board",
-      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55633338&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM&referNonce=8bd22c500f2c62d6e450&",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55633338&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM&referNonce=4666d6eb48911aa19a52&",
       "description": "수면기사/임상병리사 경력무관 채용 - 정규직 서울스페셜수면의원 서울 강남구 경력무관 ~12.20(일) 스크랩"
     },
     {
-      "id": "clinical-4320875113127587842",
+      "id": "clinical-1227173915573313180",
       "title": "수면기사/임상병리사 경력무관 채용 - 정규직 서울 강남구 문화생활비 서울스페셜수면의원 기업이미지 ~12.20(일)",
       "organization": "사람인",
       "category": "clinical",
@@ -627,7 +611,7 @@
       "description": "수면기사/임상병리사 경력무관 채용 - 정규직 서울 강남구 문화생활비 서울스페셜수면의원 기업이미지 ~12.20(일) 스크랩 입사지원"
     },
     {
-      "id": "clinical-7156369675325542549",
+      "id": "clinical-339750178754202097",
       "title": "병리팀 계약직 임상병리사 채용 공고 경남 창원시 경력무관 초대졸↑ 한병리과의원 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -643,8 +627,8 @@
       "description": "병리팀 계약직 임상병리사 채용 공고 경남 창원시 경력무관 초대졸↑ 한병리과의원 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-92130115672460271",
-      "title": "병리과 임상병리사 채용(신입,경력) 서울 금천구 경력무관 초대졸↑ 미오그린슈머병리과의원 D-4",
+      "id": "clinical-8251015461644223544",
+      "title": "병리과 임상병리사 채용(신입,경력) 서울 금천구 경력무관 초대졸↑ 미오그린슈머병리과의원 D-3",
       "organization": "사람인",
       "category": "clinical",
       "track": "clinical",
@@ -656,10 +640,10 @@
       "source": "사람인 임상병리",
       "sourceType": "job-board",
       "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55518533&cn=job-industry&cns=recently-list&t_category=job_recruit&t_content=generic&referNonce=",
-      "description": "병리과 임상병리사 채용(신입,경력) 서울 금천구 경력무관 초대졸↑ 미오그린슈머병리과의원 D-4 스크랩 입사지원"
+      "description": "병리과 임상병리사 채용(신입,경력) 서울 금천구 경력무관 초대졸↑ 미오그린슈머병리과의원 D-3 스크랩 입사지원"
     },
     {
-      "id": "clinical-6320758719903476555",
+      "id": "clinical-1266816551829938796",
       "title": "병리과 임상병리사 채용(신입,경력) 미오그린슈머병리과의원 서울 금천구 경력무관 ~12.09(수)",
       "organization": "사람인",
       "category": "clinical",
@@ -671,12 +655,12 @@
       "status": "unknown",
       "source": "사람인 임상병리",
       "sourceType": "job-board",
-      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55518533&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM&referNonce=8bd22c500f2c62d6e450&",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55518533&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM&referNonce=4666d6eb48911aa19a52&",
       "description": "병리과 임상병리사 채용(신입,경력) 미오그린슈머병리과의원 서울 금천구 경력무관 ~12.09(수) 스크랩"
     },
     {
-      "id": "clinical-2990219039978359969",
-      "title": "병리과 검사실 임상병리사 경력무관 채용 충북 청주시 흥덕구 상여금 맑은병리과의원 D-4",
+      "id": "clinical-7514994898054777360",
+      "title": "병리과 검사실 임상병리사 경력무관 채용 충북 청주시 흥덕구 상여금 맑은병리과의원 D-3",
       "organization": "사람인",
       "category": "clinical",
       "track": "clinical",
@@ -688,26 +672,10 @@
       "source": "사람인 임상병리",
       "sourceType": "job-board",
       "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55742347&cn=job-industry&cns=recently-list&t_category=job_recruit&t_content=generic&referNonce=",
-      "description": "병리과 검사실 임상병리사 경력무관 채용 충북 청주시 흥덕구 상여금 맑은병리과의원 D-4 스크랩 입사지원"
+      "description": "병리과 검사실 임상병리사 경력무관 채용 충북 청주시 흥덕구 상여금 맑은병리과의원 D-3 스크랩 입사지원"
     },
     {
-      "id": "clinical-5224003018487648934",
-      "title": "마감임박 [인천][부평]청각사 청능사 임상병리사 신입/경력 채용 인천 부평구 경력무관 초대졸↑ 부평뱅뱅이비인후과 기업이미지 상시채용",
-      "organization": "사람인",
-      "category": "clinical",
-      "track": "clinical",
-      "region": "서울/경기",
-      "employmentType": "임상병리",
-      "postedAt": "",
-      "deadline": "",
-      "status": "unknown",
-      "source": "사람인 임상병리",
-      "sourceType": "job-board",
-      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55233774&cn=job-industry&cns=recently-list&t_category=job_recruit&t_content=generic&referNonce=",
-      "description": "마감임박 [인천][부평]청각사 청능사 임상병리사 신입/경력 채용 인천 부평구 경력무관 초대졸↑ 부평뱅뱅이비인후과 기업이미지 상시채용 스크랩 입사지원"
-    },
-    {
-      "id": "clinical-6937705042198209299",
+      "id": "clinical-5954934148602983069",
       "title": "동해이레요양병원에서 함께 일하실 임상병리사 모집 동해이레요양병원 강원 동해시 경력무관 ~12.18(금)",
       "organization": "사람인",
       "category": "clinical",
@@ -719,11 +687,11 @@
       "status": "unknown",
       "source": "사람인 임상병리",
       "sourceType": "job-board",
-      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55757719&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM&referNonce=8bd22c500f2c62d6e450&",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55757719&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM&referNonce=4666d6eb48911aa19a52&",
       "description": "동해이레요양병원에서 함께 일하실 임상병리사 모집 동해이레요양병원 강원 동해시 경력무관 ~12.18(금) 스크랩"
     },
     {
-      "id": "clinical-216509157064698582",
+      "id": "clinical-2919917837348040067",
       "title": "동해이레요양병원에서 함께 일하실 임상병리사 모집 강원 동해시 외 칼퇴근 보장 동해이레요양병원 기업이미지 ~12.18(금)",
       "organization": "사람인",
       "category": "clinical",
@@ -739,7 +707,7 @@
       "description": "동해이레요양병원에서 함께 일하실 임상병리사 모집 강원 동해시 외 칼퇴근 보장 동해이레요양병원 기업이미지 ~12.18(금) 스크랩 입사지원"
     },
     {
-      "id": "uiwang-2948181427620164378",
+      "id": "uiwang-8308190360986002162",
       "title": "동주민센터",
       "organization": "의왕시청",
       "category": "public",
@@ -755,7 +723,7 @@
       "status": "unknown"
     },
     {
-      "id": "uiwang-1700593136808544024",
+      "id": "uiwang-8616422480338378757",
       "title": "노인장애인과",
       "organization": "의왕시청",
       "category": "public",
@@ -771,7 +739,7 @@
       "status": "unknown"
     },
     {
-      "id": "clinical-4230960230758846060",
+      "id": "clinical-7475970100531600294",
       "title": "김포 풍무역 수면다원검사를 진행할 프리랜서 병리사를 모십니다 경기 김포시 경력무관 초대졸↑ (주)마이메딕스 기업이미지 ~12.29(화)",
       "organization": "사람인",
       "category": "clinical",
@@ -787,8 +755,8 @@
       "description": "김포 풍무역 수면다원검사를 진행할 프리랜서 병리사를 모십니다 경기 김포시 경력무관 초대졸↑ (주)마이메딕스 기업이미지 ~12.29(화) 스크랩 입사지원"
     },
     {
-      "id": "clinical-5820502796069939803",
-      "title": "계약직 임상병리사(출장검진) 모집 대전 중구 경력무관 학력무관 인구보건복지협회 대전충남지회 내일마감",
+      "id": "clinical-1826545728526807555",
+      "title": "계약직 임상병리사(출장검진) 모집 대전 중구 경력무관 학력무관 인구보건복지협회 대전충남지회 오늘마감",
       "organization": "사람인",
       "category": "clinical",
       "track": "clinical",
@@ -800,10 +768,10 @@
       "source": "사람인 임상병리",
       "sourceType": "job-board",
       "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55678025&cn=job-industry&cns=recently-list&t_category=job_recruit&t_content=generic&referNonce=",
-      "description": "계약직 임상병리사(출장검진) 모집 대전 중구 경력무관 학력무관 인구보건복지협회 대전충남지회 내일마감 스크랩 입사지원"
+      "description": "계약직 임상병리사(출장검진) 모집 대전 중구 경력무관 학력무관 인구보건복지협회 대전충남지회 오늘마감 스크랩 입사지원"
     },
     {
-      "id": "clinical-3041574328789849076",
+      "id": "clinical-8274357711497446482",
       "title": "경기 이천 수면다원검사를 진행할 임상병리사분을 모십니다 경기 이천시 경력무관 초대졸↑ (주)마이메딕스 기업이미지 ~12.30(수)",
       "organization": "사람인",
       "category": "clinical",
@@ -819,7 +787,7 @@
       "description": "경기 이천 수면다원검사를 진행할 임상병리사분을 모십니다 경기 이천시 경력무관 초대졸↑ (주)마이메딕스 기업이미지 ~12.30(수) 스크랩 입사지원"
     },
     {
-      "id": "cabin-4662524931030904783",
+      "id": "cabin-9168706358391866283",
       "title": "ä¸­å½åæ¹èªç©ºæèç½",
       "organization": "중국남방항공",
       "category": "cabin",
@@ -835,8 +803,8 @@
       "description": "ä¸­å½åæ¹èªç©ºæèç½"
     },
     {
-      "id": "clinical-2734734515859771152",
-      "title": "[인천][부평]청각사 청능사 임상병리사 신입/경력 채용 부평뱅뱅이비인후과 마감임박 상시채용",
+      "id": "clinical-4147832284528534361",
+      "title": "[인천][부평]청각사 청능사 임상병리사 신입/경력 채용 부평뱅뱅이비인후과 인기있는 상시채용",
       "organization": "사람인",
       "category": "clinical",
       "track": "clinical",
@@ -848,10 +816,10 @@
       "source": "사람인 임상병리",
       "sourceType": "job-board",
       "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55233774",
-      "description": "[인천][부평]청각사 청능사 임상병리사 신입/경력 채용 부평뱅뱅이비인후과 마감임박 상시채용"
+      "description": "[인천][부평]청각사 청능사 임상병리사 신입/경력 채용 부평뱅뱅이비인후과 인기있는 상시채용"
     },
     {
-      "id": "clinical-7836822319866949339",
+      "id": "clinical-7822626535192327949",
       "title": "[녹십자그룹] GC셀 검체 관리 서비스 매니저 채용 (중부산) 부산 동래구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -867,7 +835,7 @@
       "description": "[녹십자그룹] GC셀 검체 관리 서비스 매니저 채용 (중부산) 부산 동래구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-1588836880546730870",
+      "id": "clinical-7536679909413181640",
       "title": "[녹십자그룹] GC셀 검체 관리 서비스 매니저 채용 (서부산) 부산 사상구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -883,7 +851,7 @@
       "description": "[녹십자그룹] GC셀 검체 관리 서비스 매니저 채용 (서부산) 부산 사상구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-9120864907690015753",
+      "id": "clinical-7000655663579269604",
       "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (전주) 전북 전주시 덕진구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -899,7 +867,7 @@
       "description": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (전주) 전북 전주시 덕진구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-4484284301115415704",
+      "id": "clinical-3917415252710611634",
       "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (전주) (주)지씨셀 전북 전주시 덕진구 신입 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -911,11 +879,11 @@
       "status": "unknown",
       "source": "사람인 임상병리",
       "sourceType": "job-board",
-      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55755082&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM&referNonce=8bd22c500f2c62d6e450&",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55755082&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM&referNonce=4666d6eb48911aa19a52&",
       "description": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (전주) (주)지씨셀 전북 전주시 덕진구 신입 채용시 스크랩"
     },
     {
-      "id": "clinical-1235675646250358293",
+      "id": "clinical-7419615358153465491",
       "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (안양) 경기 안양시 동안구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -931,7 +899,23 @@
       "description": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (안양) 경기 안양시 동안구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-4039162803391537474",
+      "id": "clinical-6966128451616952791",
+      "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (안산) 경기 시흥시 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
+      "organization": "사람인",
+      "category": "clinical",
+      "track": "clinical",
+      "region": "경기",
+      "employmentType": "임상병리",
+      "postedAt": "",
+      "deadline": "",
+      "status": "unknown",
+      "source": "사람인 임상병리",
+      "sourceType": "job-board",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55503235&cn=job-industry&cns=recently-list&t_category=job_recruit&t_content=generic&referNonce=",
+      "description": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (안산) 경기 시흥시 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
+    },
+    {
+      "id": "clinical-8538844142741722141",
       "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (성북) 서울 강북구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -947,7 +931,7 @@
       "description": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (성북) 서울 강북구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-8576038303842080679",
+      "id": "clinical-6536789263120460933",
       "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (서초) 서울 서초구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -963,7 +947,7 @@
       "description": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (서초) 서울 서초구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-1005333705686061364",
+      "id": "clinical-3053559320337826854",
       "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (동대전) 대전 서구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -979,7 +963,7 @@
       "description": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (동대전) 대전 서구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-2923320501139682704",
+      "id": "clinical-8187985529808446688",
       "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (동대구) 대구 동구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -995,7 +979,7 @@
       "description": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (동대구) 대구 동구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-1751027471541700272",
+      "id": "clinical-4136113924861128599",
       "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (구리) 경기 구리시 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
       "organization": "사람인",
       "category": "clinical",
@@ -1011,7 +995,23 @@
       "description": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (구리) 경기 구리시 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
     },
     {
-      "id": "clinical-9063332716859285034",
+      "id": "clinical-7214477802574633475",
+      "title": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (광주) 전남광주 북구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시",
+      "organization": "사람인",
+      "category": "clinical",
+      "track": "clinical",
+      "region": "서울/경기",
+      "employmentType": "임상병리",
+      "postedAt": "",
+      "deadline": "",
+      "status": "unknown",
+      "source": "사람인 임상병리",
+      "sourceType": "job-board",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55755075&cn=job-industry&cns=recently-list&t_category=job_recruit&t_content=generic&referNonce=",
+      "description": "[녹십자 그룹] GC셀 검체 관리 서비스 매니저 채용 (광주) 전남광주 북구 외 신입 학력무관 (주)지씨셀 기업이미지 채용시 스크랩 입사지원"
+    },
+    {
+      "id": "clinical-7185046059538274767",
       "title": "SMC 세민병원 임상병리사 직원채용 울산 중구 경력1년↑ 초대졸↑ (의)에스엠씨의료재단 채용시",
       "organization": "사람인",
       "category": "clinical",
