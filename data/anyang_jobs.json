@@ -1,18 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T01:53:10.457219",
+    "generatedAt": "2026-12-28T02:20:55.126455",
     "source": "anyang-living-area-v3",
-    "count": 19,
+    "count": 21,
     "listUrls": [
       "https://www.saramin.co.kr/zf_user/jobs/list/domestic?searchword=%EC%95%88%EC%96%91&loc_cd=101000,101020,101030",
       "https://www.alba.co.kr/job/DetailList.asp?area=13110",
       "https://www.jobkorea.co.kr/Search/?stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C"
     ],
-    "errors": [
-      "https://www.alba.co.kr/job/DetailList.asp?area=13110: HTTPSConnectionPool(host='www.alba.co.kr', port=443): Max retries exceeded with url: /job/DetailList.asp?area=13110 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.alba.co.kr', port=443) at 0x7f8594997c50>, 'Connection to www.alba.co.kr timed out. (connect timeout=20)'))"
-    ],
-    "rawCount": 19,
-    "keptCount": 19,
+    "errors": [],
+    "rawCount": 21,
+    "keptCount": 21,
     "notes": [
       "living-area focused",
       "job-board noise cleanup",
@@ -21,7 +19,7 @@
   },
   "jobs": [
     {
-      "id": "anyang-3433453353004514582",
+      "id": "anyang-1933276613744849532",
       "title": "어린이집 파견 영어강사 모집(안양,과천,군포,의왕)",
       "organization": "잡코리아 안양",
       "category": "short",
@@ -32,11 +30,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50517006?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=3&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50517006?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=3&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "어린이집 파견 영어강사 모집(안양,과천,군포,의왕)"
     },
     {
-      "id": "anyang-7116661293157105104",
+      "id": "anyang-8565461710013330492",
       "title": "튼튼킨더월드",
       "organization": "어린이집 파견 영어강사 모집(안양,과천,군포,의왕)",
       "category": "short",
@@ -47,11 +45,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50517006?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=3&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50517006?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=3&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "스크랩 어린이집 파견 영어강사 모집(안양,과천,군포,의왕) 경기 안양시 유아·유치원·어린이집, 외국어강사 시급 ~45,000원 즉시 지원 경력무관"
     },
     {
-      "id": "anyang-2684118365517967242",
+      "id": "anyang-8543940877966613053",
       "title": "(안양,의왕,군포,과천,시흥) 운전직 채용/운전만/초보,1종가능/비용X",
       "organization": "잡코리아 안양",
       "category": "short",
@@ -62,11 +60,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518961?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=4&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518961?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=4&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "(안양,의왕,군포,과천,시흥) 운전직 채용/운전만/초보,1종가능/비용X"
     },
     {
-      "id": "anyang-3549853879677209346",
+      "id": "anyang-5495879621300455090",
       "title": "㈜극동글로비스",
       "organization": "신입 지원 가능 스크랩",
       "category": "short",
@@ -77,11 +75,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518961?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=4&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518961?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=4&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "신입 지원 가능 스크랩 (안양,의왕,군포,과천,시흥) 운전직 채용/운전만/초보,1종가능/비용X 경기 군포시 외 5 물류·운송·배송, 납품·배송기사, 수행·운전기사, 화물·중장비기사 월급 300~800만원 즉시 지원 신입·경력 • 화물복지카드 , 공휴일 휴무"
     },
     {
-      "id": "anyang-3008691677111561516",
+      "id": "anyang-820171223995245172",
       "title": "(안양,군포,과천,의왕,광명)경기물류 운전기사 채용/운전만/주5일/초보,1종",
       "organization": "잡코리아 안양",
       "category": "short",
@@ -92,11 +90,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515611?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=5&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515611?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=5&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "(안양,군포,과천,의왕,광명)경기물류 운전기사 채용/운전만/주5일/초보,1종"
     },
     {
-      "id": "anyang-6970131980377924341",
+      "id": "anyang-6725936330144838436",
       "title": "㈜극동글로비스",
       "organization": "신입 지원 가능 스크랩",
       "category": "short",
@@ -107,11 +105,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515611?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=5&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515611?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=5&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "신입 지원 가능 스크랩 (안양,군포,과천,의왕,광명)경기물류 운전기사 채용/운전만/주5일/초보,1종 경기 의왕시 외 5 물류·운송·배송, 납품·배송기사, 수행·운전기사, 화물·중장비기사 월급 300~800만원 즉시 지원 신입·경력 • 화물복지카드 , 공휴일 휴무"
     },
     {
-      "id": "anyang-2694643937666193020",
+      "id": "anyang-3374465370232319990",
       "title": "[의왕,광명,안양,군포,과천] 운전기사님 모집/주5일/초보,1종가능/운전만.",
       "organization": "잡코리아 안양",
       "category": "short",
@@ -122,11 +120,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50346666?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=6&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50346666?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=6&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "[의왕,광명,안양,군포,과천] 운전기사님 모집/주5일/초보,1종가능/운전만."
     },
     {
-      "id": "anyang-5545040940310707310",
+      "id": "anyang-4353439359551317900",
       "title": "㈜극동글로비스",
       "organization": "신입 지원 가능 스크랩",
       "category": "short",
@@ -137,11 +135,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50346666?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=6&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50346666?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=6&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "신입 지원 가능 스크랩 [의왕,광명,안양,군포,과천] 운전기사님 모집/주5일/초보,1종가능/운전만. 경기 의왕시 외 5 물류·운송·배송, 납품·배송기사, 수행·운전기사, 화물·중장비기사 월급 300~800만원 즉시 지원 신입·경력 • 화물복지카드 , 공휴일 휴무"
     },
     {
-      "id": "anyang-1551812484924296376",
+      "id": "anyang-1553312482557482141",
       "title": "(안양,의왕,군포,과천,시흥) 운전 직원 채용/운전만/초보,1종가능/상하차X",
       "organization": "잡코리아 안양",
       "category": "short",
@@ -152,11 +150,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388419?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=7&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388419?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=7&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "(안양,의왕,군포,과천,시흥) 운전 직원 채용/운전만/초보,1종가능/상하차X"
     },
     {
-      "id": "anyang-369673155499047859",
+      "id": "anyang-1540546496204344108",
       "title": "극동통상㈜",
       "organization": "신입 지원 가능 스크랩",
       "category": "short",
@@ -167,11 +165,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388419?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=7&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388419?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=7&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "신입 지원 가능 스크랩 (안양,의왕,군포,과천,시흥) 운전 직원 채용/운전만/초보,1종가능/상하차X 경기 군포시 외 5 물류·운송·배송, 납품·배송기사, 수행·운전기사, 화물·중장비기사 월급 300~800만원 즉시 지원 신입·경력 • 공휴일 휴무"
     },
     {
-      "id": "anyang-6460581366406861468",
+      "id": "anyang-3120815007983397028",
       "title": "(안양,군포,과천,의왕,광명)경기물류 운전기사 채용/운전만/주5일/초보,1종",
       "organization": "잡코리아 안양",
       "category": "short",
@@ -182,11 +180,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50386992?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=8&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50386992?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=8&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "(안양,군포,과천,의왕,광명)경기물류 운전기사 채용/운전만/주5일/초보,1종"
     },
     {
-      "id": "anyang-169984107008063212",
+      "id": "anyang-529959134838652638",
       "title": "극동통상㈜",
       "organization": "신입 지원 가능 스크랩",
       "category": "short",
@@ -197,11 +195,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50386992?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=8&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50386992?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=8&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "신입 지원 가능 스크랩 (안양,군포,과천,의왕,광명)경기물류 운전기사 채용/운전만/주5일/초보,1종 경기 의왕시 외 5 물류·운송·배송, 납품·배송기사, 수행·운전기사, 화물·중장비기사 월급 300~800만원 즉시 지원 신입·경력 • 화물복지카드 , 공휴일 휴무"
     },
     {
-      "id": "anyang-7058345617661546760",
+      "id": "anyang-1475350124580577547",
       "title": "(군포,의왕,안양,광명,과천)운전기사님채용/주5/1종,초보/운전만/몸쓰는일X",
       "organization": "잡코리아 안양",
       "category": "short",
@@ -212,11 +210,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50357247?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=10&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50357247?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=10&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "(군포,의왕,안양,광명,과천)운전기사님채용/주5/1종,초보/운전만/몸쓰는일X"
     },
     {
-      "id": "anyang-3044314577276926064",
+      "id": "anyang-2651078796300200685",
       "title": "극동통상㈜",
       "organization": "(군포,의왕,안양,광명,과천)운전기사님채용/주5/1종,초보/운전만/몸쓰는일X",
       "category": "short",
@@ -227,12 +225,12 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50357247?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=10&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50357247?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=10&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "스크랩 (군포,의왕,안양,광명,과천)운전기사님채용/주5/1종,초보/운전만/몸쓰는일X 경기 의왕시 외 5 물류·운송·배송, 납품·배송기사, 수행·운전기사, 화물·중장비기사 월급 300~800만원 즉시 지원 경력무관 • 공휴일 휴무"
     },
     {
-      "id": "anyang-7781694644523821897",
-      "title": "[안양] 유아체육 선생님 2명 채용 (신입 가능·교육기간 급여)",
+      "id": "anyang-3417403313596208317",
+      "title": "[안양] 유아체육 선생님 2명 모집 (신입 가능·교육기간 급여)",
       "organization": "잡코리아 안양",
       "category": "short",
       "track": "short",
@@ -242,11 +240,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50570904?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=12&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
-      "description": "[안양] 유아체육 선생님 2명 채용 (신입 가능·교육기간 급여)"
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50602531?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=12&sc=630&traceId=306de984286ccde46891ebef88e89900",
+      "description": "[안양] 유아체육 선생님 2명 모집 (신입 가능·교육기간 급여)"
     },
     {
-      "id": "anyang-6654743303845724002",
+      "id": "anyang-7041221057010896851",
       "title": "더블비 컴퍼니",
       "organization": "신입 지원 가능 스크랩",
       "category": "short",
@@ -257,11 +255,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50570904?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=12&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
-      "description": "신입 지원 가능 스크랩 [안양] 유아체육 선생님 2명 채용 (신입 가능·교육기간 급여) 경기 학습지·방문교육, 스포츠강사 월급 250~290만원 즉시 지원 신입·경력 • 휴일근로수당 , 퇴직금 , 휴가제도 , 건강보험 , 고용보험 , 국민연금 , 산재보험"
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50602531?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=12&sc=630&traceId=306de984286ccde46891ebef88e89900",
+      "description": "신입 지원 가능 스크랩 [안양] 유아체육 선생님 2명 모집 (신입 가능·교육기간 급여) 경기 학습지·방문교육, 스포츠강사 월급 250~290만원 즉시 지원 신입·경력"
     },
     {
-      "id": "anyang-6352188715255656231",
+      "id": "anyang-9120070185271558807",
       "title": "한샘리하우스 바로디자인 대리점",
       "organization": "리모델링 전문가 정규직 / 4대보험 / 경력무관 모집합니다",
       "category": "short",
@@ -272,11 +270,41 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50296732?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=14&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50296732?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=14&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "스크랩 리모델링 전문가 정규직 / 4대보험 / 경력무관 모집합니다 경기 군포시 인테리어·자재, 실내디자이너, 공간디자이너, 건축기사 즉시 지원 경력무관 • 4대보험"
     },
     {
-      "id": "anyang-6055989798072855933",
+      "id": "anyang-4535634030235780366",
+      "title": "[하이트진로 특판안양지점] 2027 수도권 1위 도급직(MD) 1기 멤버 모집",
+      "organization": "잡코리아 안양",
+      "category": "short",
+      "track": "short",
+      "region": "안양",
+      "employmentType": "단기/알바",
+      "postedAt": "",
+      "deadline": "",
+      "source": "잡코리아 안양",
+      "sourceType": "job-board",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50536112?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=17&sc=630&traceId=306de984286ccde46891ebef88e89900",
+      "description": "[하이트진로 특판안양지점] 2027 수도권 1위 도급직(MD) 1기 멤버 모집"
+    },
+    {
+      "id": "anyang-6864753612450423521",
+      "title": "㈜제일비엠시",
+      "organization": "신입 지원 가능 스크랩",
+      "category": "short",
+      "track": "short",
+      "region": "안양",
+      "employmentType": "단기/알바",
+      "postedAt": "",
+      "deadline": "",
+      "source": "잡코리아 안양",
+      "sourceType": "job-board",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50536112?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=17&sc=630&traceId=306de984286ccde46891ebef88e89900",
+      "description": "신입 지원 가능 스크랩 [하이트진로 특판안양지점] 2027 수도권 1위 도급직(MD) 1기 멤버 모집 경기 안양시 백화점·유통·도소매, 법인영업, 영업관리, 영업지원 연봉 3,800만원~ 즉시 지원 신입·경력 • 경조사 지원 , 우수사원 포상제도 , 포상제도 , 퇴직연금 , 휴가제도 , 건강보험 , 고용보험 , 국민연금 , 산재보험 , 공휴일 휴무 , 업무활동비 지원"
+    },
+    {
+      "id": "anyang-922521850677072430",
       "title": "[기아평촌중앙대리점] 자동차 영업사원 신입·경력 모집 (초보 가능)",
       "organization": "잡코리아 안양",
       "category": "short",
@@ -287,11 +315,11 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50554699?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=17&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50554699?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=18&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "[기아평촌중앙대리점] 자동차 영업사원 신입·경력 모집 (초보 가능)"
     },
     {
-      "id": "anyang-8770513632657886195",
+      "id": "anyang-7347419434165817304",
       "title": "기아평촌중앙대리점",
       "organization": "[기아평촌중앙대리점] 자동차 영업사원 신입·경력 모집 (초보 가능)",
       "category": "short",
@@ -302,7 +330,7 @@
       "deadline": "",
       "source": "잡코리아 안양",
       "sourceType": "job-board",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50554699?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=17&sc=630&traceId=50563f7e5ad1c2b29db371184700e4d3",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50554699?Oem_Code=C1&logpath=1&stext=%EC%95%88%EC%96%91+%EA%B5%B0%ED%8F%AC+%EC%9D%98%EC%99%95+%EA%B3%BC%EC%B2%9C&listno=18&sc=630&traceId=306de984286ccde46891ebef88e89900",
       "description": "스크랩 [] 자동차 영업사원 신입·경력 모집 (초보 가능) 경기 안양시 자동차·조선·철강·항공, 제품영업, 서비스영업 즉시 지원 경력무관"
     }
   ]
